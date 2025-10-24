@@ -1,2 +1,10 @@
 # Introduction to Python
 
+
+* Session 1. Introduction to Python
+
+* Session 2. Dealing with text and XML files
+
+* Session 3. POS tagging and automatic terminology extraction
+
+* Session 4. Neural Machine Translation and Artificial Intelligence
