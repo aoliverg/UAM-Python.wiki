@@ -1,6 +1,6 @@
 * [Session 1. Introduction to Python](https://github.com/aoliverg/UAM-Python/wiki/Session-1.-Introduction-to-Python)
 
-* Session 2. Dealing with text and XML files
+* [Session 2. Dealing with text and XML files](https://github.com/aoliverg/UAM-Python/wiki)
 
 * Session 3. POS tagging and automatic terminology extraction
 
