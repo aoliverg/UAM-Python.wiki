@@ -29,7 +29,7 @@ We can add a line in the program to wait for the user to click any key (example2
 
 ```
 print("Hello")
-input("Press any key to close...")
+input("Press ENTER to close...")
 ```
 
 Now we can run it directly, double-clicking in the program
